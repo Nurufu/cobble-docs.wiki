@@ -36,7 +36,7 @@ Example: hp=5 will return all Pokemon with an HP IV of 5, whereas !hp=5 will ret
   * Shows all Pokemon with X amount of perfect IVs
     * 1x will show all Pokemon with AT LEAST 1 perfect IV, 2x will show 2 or more, 3x will show 3 or more and so on
 
-* ## %> / %<
+* ## %>X / %<X
   * Shows all Pokemon with an IV % total greater than or equal to / less than or equal to X
     * Example: %>50 will show all Pokemon with an IV % total greater than or equal to 50%
 
