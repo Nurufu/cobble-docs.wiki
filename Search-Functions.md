@@ -1,5 +1,5 @@
 # **All search options can be inverted by adding an "!" at the beginning of the search**
-Example: hp=5 will return all Pokemon with an HP IV of 5, where-as !hp=5 will return all Pokemon WITHOUT an HP IV of 5
+Example: hp=5 will return all Pokemon with an HP IV of 5, whereas !hp=5 will return all Pokemon WITHOUT an HP IV of 5
 
 ***
 
